@@ -1,5 +1,10 @@
 ## Generate video
 
+받아들인 이미지를 기반으로 영상을 제작하는 기능
+___________
+
+### Request 
+
 - Endpoint 
 
 > `[SERVER_ADDRESS]/generate`
@@ -27,5 +32,17 @@
       "caption": "hestia"
     }
 		]
+}
+```
+
+### Response 
+
+영상을 제작하기 위해 많은 시간이 소요되므로 응답만 먼저 하고 영상은 제작 완료 후 클라우드에 업로드 됨
+____________
+
+```
+{
+    "success": true,
+    "message": "Pending generate video."
 }
 ```
