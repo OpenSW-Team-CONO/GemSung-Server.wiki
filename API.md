@@ -1,4 +1,14 @@
+## Generate video
+
+- Endpoint 
+
 `[SERVER_ADDRESS]/generate`
+
+- Method
+
+`POST`
+
+- Body
 
 ```
 {
