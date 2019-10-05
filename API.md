@@ -2,11 +2,11 @@
 
 - Endpoint 
 
-`[SERVER_ADDRESS]/generate`
+> `[SERVER_ADDRESS]/generate`
 
 - Method
 
-`POST`
+> `POST`
 
 - Body
 
